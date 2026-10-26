@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/php:437d1c8
+FROM ghcr.io/cyber-dojo-languages/php:5c1bfc2@sha256:9bdf0112beb07412e94adfd451018f015ce06495c9572d48545bd30aebbfedb9
 LABEL maintainer=jon@jaggersoft.com
 
 COPY install.sh .
